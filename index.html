@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Homepage | Muhammad Harith Iskandar</title>
+	<link rel="stylesheet" type="text/css" href="css/style1.css">
+</head>
+<body>
+
+	<div class="navbar">
+		<a href="index.html" class="active">Homepage</a>
+		<a href="aboutme.html">About Me</a>
+		<a href="education.html">Education</a>
+		<a href="galery.html">Gallery</a>
+		<a href="contanct.html">My Contact</a>
+	</div>
+
+	<div class="container">
+		<iframe src="https://free.timeanddate.com/clock/iap635sj/n4784/fn12/fs18/fcfff/tc22d/ftb/bls0/brs0/bts4/btc00b" frameborder="0" width="125" height="25" align="right"></iframe>
+
+		<h1 style="text-align: center;">Welcome to My Personal Website</h1>
+		<hr style="height: 3px; border-width: 0; text-align: left; margin-left: 0; width: 100%; background-color: blueviolet;">
+		
+		<center>
+			<img src="images/profile.jpg" alt="Profile Photo" width="220" style="border: 5px solid royalblue; border-radius: 10px; margin-top: 15px;">
+		</center>
+
+		<h2 style="text-align: center;">Hello! I am Muhammad Harith Iskandar</h2>
+		<p style="background-color: darkred; color: white; padding: 12px; border: 3px dashed green; text-align: center;">
+			Information Management Student at Universiti Teknologi MARA (UiTM) Cawangan Kelantan
+		</p>
+
+		<h3>This is my motto!</h3>
+		<p id="welcomeText">Click the button below to see my personal motto for 2026!</p>
+		<button type="button" onclick='document.getElementById("welcomeText").innerHTML="Everyday is a summer vacation!"'>Reveal Motto</button>
+
+		<h3>Interactive Highlight</h3>
+		<p id="highlightGoal">My Goal: Master Web Design & Information Management.</p>
+		<script>
+			function highlightMyGoal() {
+				document.getElementById("highlightGoal").style.fontSize = "24px";
+				document.getElementById("highlightGoal").style.color = "crimson";
+				document.getElementById("highlightGoal").style.fontFamily = "Tahoma";
+			}
+		</script>
+		<button type="button" onclick="highlightMyGoal()">Highlight Goal</button>
+
+		
+		<h3>Welcome Message</h3>
+		<button type="button" onclick="welcomeAlert()">Click for Greeting</button>
+		<script>
+			function welcomeAlert() {
+				alert("Welcome to Muhammad Harith Iskandar's Personal Website!\nThank you for visiting.");
+			}
+		</script>
+	</div>
+
+	<footer>
+		&copy; 2026 Muhammad Harith Iskandar | IMD318 Personal Website
+	</footer>
+
+</body>
+</html>
